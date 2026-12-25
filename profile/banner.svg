@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img">
+<title>YOINK Research — Their silicon. Our rules.</title>
+<rect width="1200" height="380" fill="#080808"/>
+<g fill="#f2f0eb" font-family="monospace" font-size="18" letter-spacing="2">
+<text x="38" y="42" font-weight="bold">YOINK RESEARCH</text>
+<text x="1162" y="42" text-anchor="end">SEOUL / KR</text>
+</g>
+<path stroke="#494949" d="M38 63H1162"/>
+<defs>
+<path id="T" d="M0 0H80V23H54V100H26V23H0Z"/>
+<path id="H" d="M0 0H28V38H52V0H80V100H52V61H28V100H0Z"/>
+<path id="E" d="M0 0H72V22H28V39H68V60H28V78H72V100H0Z"/>
+<path id="I" d="M0 0H28V100H0Z"/>
+<path id="R" fill-rule="evenodd" d="M0 0H48Q79 0 79 30Q79 51 63 55L83 100H52L36 62H28V100H0ZM28 21V42H40Q51 42 51 31Q51 21 40 21Z"/>
+<path id="S" d="M76 32H49Q49 19 38 19Q29 19 29 27C29 39 78 35 78 67Q78 101 39 101Q0 101 0 66H28Q28 81 40 81Q50 81 50 73C50 58 1 65 1 30Q1 -1 39 -1Q76 -1 76 32Z"/>
+<path id="L" d="M0 0H28V77H68V100H0Z"/>
+<path id="C" d="M80 42H51V34Q51 21 40 21Q29 21 29 34V66Q29 79 40 79Q51 79 51 66V58H80V66Q80 101 40 101Q0 101 0 66V34Q0 -1 40 -1Q80 -1 80 34Z"/>
+<path id="O" fill-rule="evenodd" d="M0 34Q0 -1 41 -1Q82 -1 82 34V66Q82 101 41 101Q0 101 0 66ZM29 34V66Q29 79 41 79Q53 79 53 66V34Q53 21 41 21Q29 21 29 34Z"/>
+<path id="N" d="M0 0H28L56 49V0H82V100H55L26 51V100H0Z"/>
+<path id="U" d="M0 0H29V66Q29 79 41 79Q53 79 53 66V0H82V66Q82 101 41 101Q0 101 0 66Z"/>
+</defs>
+<g fill="#f2f0eb">
+<g transform="translate(38 86) scale(1.236 1.24)">
+<use href="#T"/><use href="#H" x="85"/><use href="#E" x="170"/><use href="#I" x="247"/><use href="#R" x="280"/>
+<use href="#S" x="398"/><use href="#I" x="481"/><use href="#L" x="514"/><use href="#I" x="587"/><use href="#C" x="620"/><use href="#O" x="705"/><use href="#N" x="792"/><path d="M883 76H909V100H883Z"/>
+</g>
+<g transform="translate(38 222) scale(1.236 1.24)">
+<use href="#O"/><use href="#U" x="87"/><use href="#R" x="174"/>
+<use href="#R" x="292"/><use href="#U" x="380"/><use href="#L" x="467"/><use href="#E" x="540"/><use href="#S" x="617"/><path d="M704 76H730V100H704Z"/>
+</g></g>
+<path d="M960 331H1080L1146 265V222" stroke="#009ac2" stroke-width="5" fill="none"/>
+<path fill="#009ac2" d="M1132 222H1161V251H1132Z"/>
+</svg>
