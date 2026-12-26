@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./banner-still.webp">
   <img src="./banner.webp" alt="YOINK Research. Their silicon. Our rules. A used accelerator lies under a lamp. A line goes taut, takes it, and tears the text off the screen with it. YOINK.">
 </picture>
+</p>
 
 **Independent computing research in Seoul, South Korea.** We write software for hardware on its second career.
 
